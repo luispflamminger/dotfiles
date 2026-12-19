@@ -100,8 +100,6 @@ cask "mos"
 cask "mullvad-vpn"
 # Knowledge base that works on top of a local folder of plain text Markdown files
 cask "obsidian"
-# Extracts pages, splits, merges, mixes and rotates PDF files
-cask "pdfsam-basic"
 # Control your tools with a few keystrokes
 cask "raycast"
 # Music streaming service
