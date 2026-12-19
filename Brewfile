@@ -118,3 +118,5 @@ cask "whatsapp"
 cask "zen"
 # Minimal GUI for AI code agents
 cask "t3-code"
+# Server and command-line interface for T3 Code
+cask "t3-code-cli"
