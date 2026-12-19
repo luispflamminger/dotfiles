@@ -108,6 +108,8 @@ cask "raycast"
 cask "spotify"
 # Unicode keyboard layout editor
 cask "ukelele"
+# Open-source code editor
+cask "visual-studio-code"
 # Multimedia player
 cask "vlc"
 # GPU-accelerated cross-platform terminal emulator and multiplexer
@@ -116,3 +118,5 @@ cask "wezterm"
 cask "whatsapp"
 # Gecko based web browser
 cask "zen"
+# Minimal GUI for AI code agents
+cask "t3-code"
